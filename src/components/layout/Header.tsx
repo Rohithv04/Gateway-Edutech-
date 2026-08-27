@@ -25,6 +25,7 @@ export const Header: React.FC = () => {
   const [mobileProgramsOpen, setMobileProgramsOpen] = useState(true);
   const [scrolled, setScrolled] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const timeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -34,10 +35,11 @@ export const Header: React.FC = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close menus on route change
+  // Close menus on route change and restore body scroll
   useEffect(() => {
     setMobileMenuOpen(false);
     setDropdownOpen(false);
+    document.body.style.overflow = 'unset';
   }, [pathname]);
 
   // Click outside listener for dropdown
@@ -51,7 +53,7 @@ export const Header: React.FC = () => {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  // Lock body scroll when mobile menu is open
+  // Lock body scroll when mobile menu is open, restore when closed
   useEffect(() => {
     if (mobileMenuOpen) {
       document.body.style.overflow = 'hidden';
@@ -74,6 +76,17 @@ export const Header: React.FC = () => {
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, []);
+
+  const handleMouseEnter = () => {
+    if (timeoutRef.current) clearTimeout(timeoutRef.current);
+    setDropdownOpen(true);
+  };
+
+  const handleMouseLeave = () => {
+    timeoutRef.current = setTimeout(() => {
+      setDropdownOpen(false);
+    }, 150);
+  };
 
   const getSubItemIcon = (href: string) => {
     if (href.includes('study-abroad')) return <Globe className="w-5 h-5 text-gateway-sky" />;
@@ -120,7 +133,7 @@ export const Header: React.FC = () => {
             <Logo />
           </div>
 
-          {/* Desktop Clean Navigation */}
+          {/* Desktop Navigation */}
           <nav
             aria-label="Main Navigation"
             className="hidden lg:flex items-center space-x-1 xl:space-x-2"
@@ -141,37 +154,63 @@ export const Header: React.FC = () => {
                     key={item.href}
                     ref={dropdownRef}
                     className="relative"
-                    onMouseEnter={() => setDropdownOpen(true)}
-                    onMouseLeave={() => setDropdownOpen(false)}
+                    onMouseEnter={handleMouseEnter}
+                    onMouseLeave={handleMouseLeave}
                   >
-                    <button
-                      type="button"
-                      onClick={() => setDropdownOpen(!dropdownOpen)}
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-heading font-bold rounded-lg transition-colors whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-gateway-navy ${
+                    {/* Unified Group for Direct Navigation & Dropdown Trigger */}
+                    <div
+                      className={`inline-flex items-center rounded-lg transition-colors ${
                         isActive
-                          ? 'text-gateway-navy bg-pale-blue'
-                          : 'text-primary-text hover:text-gateway-navy hover:bg-off-white'
+                          ? 'bg-pale-blue text-gateway-navy'
+                          : 'hover:bg-off-white text-primary-text'
                       }`}
-                      aria-expanded={dropdownOpen}
-                      aria-haspopup="true"
                     >
-                      <span>{item.label}</span>
-                      <ChevronDown
-                        className={`w-4 h-4 text-cool-blue-grey transition-transform duration-200 ${
-                          dropdownOpen ? 'rotate-180 text-gateway-navy' : ''
-                        }`}
-                      />
-                    </button>
+                      <Link
+                        href={item.href}
+                        onClick={() => setDropdownOpen(false)}
+                        className="px-3 py-2 text-sm font-heading font-bold hover:text-gateway-navy transition-colors whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-gateway-navy rounded-l-lg"
+                        aria-current={pathname === item.href ? 'page' : undefined}
+                      >
+                        {item.label}
+                      </Link>
 
-                    {/* Elegant Dropdown Menu */}
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          setDropdownOpen(!dropdownOpen);
+                        }}
+                        className="px-1.5 py-2 text-cool-blue-grey hover:text-gateway-navy transition-colors rounded-r-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-gateway-navy"
+                        aria-label={`Toggle ${item.label} dropdown menu`}
+                        aria-expanded={dropdownOpen}
+                        aria-haspopup="true"
+                      >
+                        <ChevronDown
+                          className={`w-4 h-4 transition-transform duration-200 ${
+                            dropdownOpen ? 'rotate-180 text-gateway-navy' : ''
+                          }`}
+                        />
+                      </button>
+                    </div>
+
+                    {/* Dropdown Menu with Hover Safety Bridge */}
                     {dropdownOpen && (
-                      <div className="absolute top-full left-0 w-80 pt-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
+                      <div
+                        className="absolute top-full left-0 w-80 pt-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150"
+                        onMouseEnter={handleMouseEnter}
+                        onMouseLeave={handleMouseLeave}
+                      >
                         <div className="rounded-2xl bg-white border border-soft-border p-3 shadow-xl space-y-1">
                           
-                          {/* Overview Link */}
+                          {/* Overview Link to Hub Page */}
                           <Link
                             href={item.href}
-                            className="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-heading font-extrabold uppercase tracking-wider text-institutional-blue hover:bg-pale-blue/60 transition-colors border-b border-soft-border/60 pb-2 mb-1"
+                            onClick={() => setDropdownOpen(false)}
+                            className={`flex items-center justify-between px-3 py-2 rounded-xl text-xs font-heading font-extrabold uppercase tracking-wider transition-colors border-b border-soft-border/60 pb-2 mb-1 ${
+                              pathname === item.href
+                                ? 'bg-pale-blue text-gateway-navy'
+                                : 'text-institutional-blue hover:bg-pale-blue/60'
+                            }`}
                           >
                             <span>Student Programmes Hub</span>
                             <ChevronRight className="w-3.5 h-3.5 text-gateway-sky" />
@@ -184,6 +223,7 @@ export const Header: React.FC = () => {
                               <Link
                                 key={child.href}
                                 href={child.href}
+                                onClick={() => setDropdownOpen(false)}
                                 className={`flex items-start gap-3 p-2.5 rounded-xl transition-all ${
                                   isSubActive
                                     ? 'bg-pale-blue text-gateway-navy'
@@ -281,7 +321,10 @@ export const Header: React.FC = () => {
           {/* Backdrop */}
           <div
             className="fixed inset-0 bg-deep-navy/40 backdrop-blur-xs transition-opacity"
-            onClick={() => setMobileMenuOpen(false)}
+            onClick={() => {
+              setMobileMenuOpen(false);
+              document.body.style.overflow = 'unset';
+            }}
             aria-hidden="true"
           />
 
@@ -303,7 +346,10 @@ export const Header: React.FC = () => {
                       <div className="flex items-center justify-between px-4 py-3 rounded-xl bg-off-white border border-soft-border/60">
                         <Link
                           href={item.href}
-                          onClick={() => setMobileMenuOpen(false)}
+                          onClick={() => {
+                            setMobileMenuOpen(false);
+                            document.body.style.overflow = 'unset';
+                          }}
                           className="font-heading font-bold text-base text-deep-navy"
                         >
                           {item.label}
@@ -324,13 +370,33 @@ export const Header: React.FC = () => {
 
                       {mobileProgramsOpen && (
                         <div className="pl-4 pr-1 py-1 space-y-1 border-l-2 border-pale-blue ml-4">
+                          {/* Link to hub */}
+                          <Link
+                            href={item.href}
+                            onClick={() => {
+                              setMobileMenuOpen(false);
+                              document.body.style.overflow = 'unset';
+                            }}
+                            className={`flex items-center justify-between px-3.5 py-2 rounded-lg text-xs font-heading font-extrabold uppercase tracking-wider transition-colors ${
+                              pathname === item.href
+                                ? 'bg-pale-blue text-gateway-navy'
+                                : 'text-institutional-blue hover:bg-off-white'
+                            }`}
+                          >
+                            <span>Student Programmes Hub</span>
+                            <ChevronRight className="w-3.5 h-3.5 text-gateway-sky" />
+                          </Link>
+
                           {item.children?.map((child) => {
                             const isSubActive = pathname === child.href;
                             return (
                               <Link
                                 key={child.href}
                                 href={child.href}
-                                onClick={() => setMobileMenuOpen(false)}
+                                onClick={() => {
+                                  setMobileMenuOpen(false);
+                                  document.body.style.overflow = 'unset';
+                                }}
                                 className={`flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-heading font-semibold transition-colors ${
                                   isSubActive
                                     ? 'bg-pale-blue text-gateway-navy'
@@ -352,7 +418,10 @@ export const Header: React.FC = () => {
                   <Link
                     key={item.href}
                     href={item.href}
-                    onClick={() => setMobileMenuOpen(false)}
+                    onClick={() => {
+                      setMobileMenuOpen(false);
+                      document.body.style.overflow = 'unset';
+                    }}
                     className={`flex items-center justify-between px-4 py-3 rounded-xl font-heading font-bold text-base transition-colors ${
                       isActive
                         ? 'bg-pale-blue text-gateway-navy'
@@ -377,7 +446,10 @@ export const Header: React.FC = () => {
                 variant="primary"
                 size="md"
                 className="w-full"
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  document.body.style.overflow = 'unset';
+                }}
               >
                 Book a Student Consultation
               </Button>
@@ -386,7 +458,10 @@ export const Header: React.FC = () => {
                 variant="secondary"
                 size="md"
                 className="w-full"
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  document.body.style.overflow = 'unset';
+                }}
               >
                 Agent / Partner Enquiry
               </Button>

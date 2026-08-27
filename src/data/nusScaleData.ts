@@ -3,7 +3,7 @@ import { FaqItem } from '@/types';
 export const nusScaleHeroData = {
   eyebrow: 'YOUTH PROGRAMMES IN SINGAPORE',
   title: 'Summer and Winter AI & Machine Learning Programs with Academic Delivery by NUS SCALE',
-  body: 'Experience a structured eight-day learning journey in Singapore that combines on-campus academic sessions, practical project work and student experience activities. The academic component is delivered by the National University of Singapore through its School of Continuing and Lifelong Education, NUS SCALE.',
+  body: 'An eight-day Singapore learning journey combining 5 days of on-campus AI and machine learning sessions delivered by NUS SCALE, practical team project work, and student experience activities.',
   primaryCta: { label: 'Enquire About the Summer Program', href: '/contact-us?program=summer#student-enquiry' },
   secondaryCta: { label: 'Enquire About the Winter Program', href: '/contact-us?program=winter#student-enquiry' },
 };
@@ -19,47 +19,47 @@ export const nusScaleGlanceTiles = [
   { label: 'Training Duration', value: '15 Hours', iconName: 'clock' },
   { label: 'Mode of Assessment', value: 'Team Project', iconName: 'users' },
   { label: 'Academic Presentation', value: 'Final Project Presentation to NUS Faculty', iconName: 'presentation' },
-  { label: 'Certificate', value: 'Certificate by NUS, subject to meeting all programme completion requirements', iconName: 'award' },
+  { label: 'Certificate', value: 'Certificate by NUS (subject to completion terms)', iconName: 'award' },
 ];
 
 export const whyJoinNusScaleData = {
-  heading: 'Structured Academic Exposure & Real-World Problem Solving',
-  body: 'Participants gain structured academic exposure to artificial intelligence and machine learning in Singapore. The learning journey combines foundational concepts, practical problem-solving, teamwork, mentor guidance and a final project showcase. It is designed to help young learners understand how AI and machine learning work and how they can be applied to real-world and business challenges.',
+  heading: 'Structured AI Exposure & Practical Problem Solving',
+  body: 'Gain foundational AI knowledge, machine learning experience, and collaborative team problem-solving in Singapore. Students work under mentor guidance and present a final project evaluated by NUS faculty.',
 };
 
 export const summerProgramDetail = {
   code: 'SUMMER PROGRAM BY NUS SCALE',
   title: 'Artificial Intelligence and Machine Learning - Machine Learning Applications',
-  heading: 'Move from AI and machine learning concepts to practical applications.',
-  body: 'The Summer Program introduces participants to key AI and machine learning technologies, including different types of machine learning algorithms. Students build hands-on experience through coding, supervised learning, data and model application, result interpretation and a collaborative project based on practical problem-solving.',
+  heading: 'From core AI concepts to applied machine learning models.',
+  body: 'Hands-on coding, supervised learning algorithms, model testing, and data-driven problem solving culminating in a team project.',
   whatYouWillLearn: [
-    'Core artificial intelligence concepts, logic and principles',
-    'The fundamentals of machine learning and common algorithm types',
-    'Hands-on coding and supervised learning models',
-    'How to test models and interpret results',
-    'How AI and machine learning can be applied to real-world data',
-    'How to develop an AI solution collaboratively with mentor guidance',
-    'How to communicate and present a project to faculty',
+    'Core AI principles and logic',
+    'Machine learning algorithm types',
+    'Hands-on coding and supervised learning',
+    'Model testing and result evaluation',
+    'Real-world data applications',
+    'Collaborative project design with mentors',
+    'Final project presentation to faculty',
   ],
-  learningOutcomes: 'By the end of the programme, participants should have a stronger foundation for developing their AI skillset through future study, training and career exploration. They should also be better able to identify opportunities to use AI to improve personal, academic or business performance.',
+  learningOutcomes: 'Build a strong foundation for future STEM studies, technical skill development, and real-world AI applications.',
   cta: { label: 'Enquire About the Summer Program', href: '/contact-us?program=summer#student-enquiry' },
 };
 
 export const winterProgramDetail = {
   code: 'WINTER PROGRAM BY NUS SCALE',
   title: 'Artificial Intelligence and Machine Learning Fundamentals',
-  heading: 'Build a clear foundation in AI, machine learning trends and business applications.',
-  body: 'The Winter Program helps participants understand what artificial intelligence and machine learning are, the principles behind them and how these technologies are being used today. Students connect AI basics and machine learning principles with current industry trends, real examples, business use cases and practical solutions.',
+  heading: 'AI foundations, emerging trends, and business applications.',
+  body: 'Explore artificial intelligence principles, current industry use cases, and practical problem solving through team-based projects.',
   whatYouWillLearn: [
-    'What artificial intelligence and machine learning are',
-    'The core principles behind AI and machine learning',
-    'Current AI and machine learning trends',
-    'Real examples of AI in modern businesses',
-    'Business applications, use cases and practical solutions',
-    'Collaborative problem-solving through a team project',
-    'How to present a final project to faculty',
+    'AI and machine learning foundations',
+    'Core principles and ethical considerations',
+    'Current AI trends and developments',
+    'Real-world business case studies',
+    'Practical problem-solving frameworks',
+    'Team project collaboration',
+    'Final project presentation to faculty',
   ],
-  learningOutcomes: 'By the end of the programme, participants should have a solid foundation for further AI learning and career development. They should also have the basic knowledge needed to recognise opportunities for AI to support personal and business performance.',
+  learningOutcomes: 'Gain essential knowledge to understand AI capabilities and identify practical business applications.',
   cta: { label: 'Enquire About the Winter Program', href: '/contact-us?program=winter#student-enquiry' },
 };
 
@@ -71,13 +71,13 @@ export const programComparisonData = [
   },
   {
     dimension: 'Primary Academic Focus',
-    summer: 'Applied machine learning, hands-on algorithm implementation, data modeling & testing',
-    winter: 'Foundational concepts, industry trends, real-world case studies & business applications',
+    summer: 'Applied machine learning, hands-on algorithm implementation & model testing',
+    winter: 'Foundational concepts, industry trends & real-world business use cases',
   },
   {
     dimension: 'Coding & Supervised Learning',
-    summer: 'Intensive hands-on coding and supervised learning model implementation',
-    winter: 'Conceptual understanding with practical examples and use cases',
+    summer: 'Hands-on coding and supervised learning model implementation',
+    winter: 'Conceptual framework with guided examples and case studies',
   },
   {
     dimension: 'Academic Delivery',
@@ -86,8 +86,8 @@ export const programComparisonData = [
   },
   {
     dimension: 'Mode of Assessment',
-    summer: 'Team project & final project presentation to NUS faculty',
-    winter: 'Team project & final project presentation to NUS faculty',
+    summer: 'Team project & presentation to NUS faculty',
+    winter: 'Team project & presentation to NUS faculty',
   },
   {
     dimension: 'Total Programme Journey',
@@ -104,57 +104,57 @@ export const programComparisonData = [
 export const eightDayJourneyData = [
   {
     day: 'Day 1',
-    title: 'Arrival and orientation',
-    description: 'Arrival, welcome and programme orientation.',
+    title: 'Arrival & Orientation',
+    description: 'Arrival, check-in, and programme orientation.',
     isAcademic: false,
     tag: 'Arrival & Welcome',
   },
   {
     day: 'Day 2',
-    title: 'AI foundation faculty session',
-    description: 'Introduction to AI concepts, logic and core principles, delivered as part of the NUS SCALE academic component.',
+    title: 'AI Foundations',
+    description: 'Introduction to AI concepts, logic, and core principles (NUS SCALE).',
     isAcademic: true,
     tag: 'NUS SCALE Academic Component',
   },
   {
     day: 'Day 3',
-    title: 'Machine learning',
-    description: 'Hands-on coding and supervised learning models, delivered as part of the NUS SCALE academic component.',
+    title: 'Machine Learning',
+    description: 'Hands-on coding and supervised learning models (NUS SCALE).',
     isAcademic: true,
     tag: 'NUS SCALE Academic Component',
   },
   {
     day: 'Day 4',
-    title: 'Data and model application',
-    description: 'Testing models and interpreting results, delivered as part of the NUS SCALE academic component.',
+    title: 'Data & Model Application',
+    description: 'Testing models and interpreting real-world data (NUS SCALE).',
     isAcademic: true,
     tag: 'NUS SCALE Academic Component',
   },
   {
     day: 'Day 5',
-    title: 'Project sprint',
-    description: 'AI solution development with mentor guidance as part of the NUS SCALE academic component.',
+    title: 'Project Sprint',
+    description: 'Collaborative AI solution development with mentor support (NUS SCALE).',
     isAcademic: true,
     tag: 'NUS SCALE Academic Component',
   },
   {
     day: 'Day 6',
-    title: 'Final project showcase',
-    description: 'Project presentation to NUS faculty and completion of the academic component.',
+    title: 'Final Project Showcase',
+    description: 'Project presentation to NUS faculty and academic wrap-up.',
     isAcademic: true,
     tag: 'Faculty Review & Completion',
   },
   {
     day: 'Day 7',
-    title: 'Singapore student experience',
-    description: 'An indicative Sentosa tour, Universal Studios visit and student experience activities. The final itinerary is subject to availability, confirmation, permissions and the agreed package.',
+    title: 'Singapore Experience',
+    description: 'Indicative Sentosa and Universal Studios educational visits (subject to confirmed package).',
     isAcademic: false,
     tag: 'Indicative Student Experience',
   },
   {
     day: 'Day 8',
-    title: 'Departure and wrap-up',
-    description: 'Programme closing and departure arrangements.',
+    title: 'Departure & Closing',
+    description: 'Programme closing, farewell, and departure arrangements.',
     isAcademic: false,
     tag: 'Closing & Departure',
   },
@@ -162,87 +162,87 @@ export const eightDayJourneyData = [
 
 export const learningExperienceCards = [
   {
-    title: 'Campus learning and global exposure',
-    description: 'Gain structured academic exposure in Singapore through a focused AI learning journey.',
+    title: 'Campus Learning in Singapore',
+    description: 'Structured academic exposure at NUS with faculty-led sessions.',
     iconName: 'landmark',
   },
   {
-    title: 'AI and machine learning track',
-    description: 'Explore AI basics, machine learning principles, current trends and applications.',
+    title: 'AI & Machine Learning Track',
+    description: 'Explore core algorithms, modern trends, and practical tools.',
     iconName: 'binary',
   },
   {
-    title: 'Team project',
-    description: 'Apply learning through collaborative project work, mentor guidance and practical problem-solving.',
+    title: 'Team Project Collaboration',
+    description: 'Apply learning through group sprints with mentor guidance.',
     iconName: 'users-2',
   },
   {
-    title: 'Final project presentation',
-    description: 'Present the completed project to NUS faculty for review as the final academic component.',
+    title: 'Faculty Presentation',
+    description: 'Showcase solutions directly to NUS faculty for feedback.',
     iconName: 'presentation',
   },
 ];
 
 export const completionRequirementsData = {
   heading: 'Programme completion requirements',
-  intro: 'To complete the programme successfully, participants must meet all of the following requirements:',
+  intro: 'To receive the Certificate by NUS, participants must satisfy the following criteria:',
   requirements: [
-    'Achieve a minimum attendance rate of 85%.',
-    'Complete and pass all assignments and projects within the required timeline.',
-    'Complete the post-programme evaluation.',
+    'Maintain at least 85% attendance across all sessions.',
+    'Complete and pass all assignments and the team project.',
+    'Submit the post-programme evaluation.',
   ],
-  footerNote: "Certificate eligibility is subject to successful completion of these requirements and the programme's applicable terms.",
+  footerNote: "Certificate eligibility is subject to meeting these criteria and applicable programme terms.",
 };
 
 export const whoCanEnquireData = {
   heading: 'Who can enquire?',
-  body: 'Students, parents, schools, colleges, education agents and organised youth groups may enquire. Eligibility can vary by intake, so the team will confirm participant suitability, group profile and readiness before registration.',
+  body: 'Open to students, parents, schools, and youth groups. Contact us with participant age, grade level, and group size to confirm intake eligibility.',
 };
 
 export const preRegistrationChecklist = {
   heading: 'What to request before registering',
   points: [
     'Confirmed Summer or Winter intake dates',
-    'Participant age or grade eligibility',
-    'Fees, payment schedule and cancellation terms',
-    'Travel, accommodation, meals, transport and insurance inclusions',
-    'Visa and entry-document requirements, where applicable',
-    'Supervision, safeguarding and emergency arrangements for minors',
-    'Final academic timetable and activity itinerary',
-    'Certificate terms and completion requirements',
+    'Participant age and grade eligibility',
+    'Fee structure, schedule, and cancellation terms',
+    'Accommodation, meals, and local transport inclusions',
+    'Visa and travel document guidelines',
+    'Supervision and emergency protocols for minors',
+    'Academic syllabus and daily timetable',
+    'Certificate criteria and completion terms',
   ],
 };
 
 export const nusScaleFaqsData: FaqItem[] = [
   {
     question: 'Is the full eight-day programme delivered by NUS?',
-    answer: 'No. NUS SCALE delivers the academic component. Other activities, services and arrangements are provided independently of NUS by the programme organiser and relevant service providers.',
+    answer: 'No. NUS SCALE delivers the academic component (5 days on campus, 15 hours). Other experiential and logistical arrangements are provided independently by the organiser.',
   },
   {
     question: 'What is the difference between the Summer and Winter Programs?',
-    answer: 'The Summer Program places greater emphasis on machine learning applications, including hands-on coding, model testing, result interpretation and work with real-world data. The Winter Program focuses on AI and machine learning fundamentals, current trends and applications in modern businesses. The final confirmed syllabus should be reviewed before registration.',
+    answer: 'The Summer Program focuses on machine learning applications with hands-on coding and model testing. The Winter Program emphasizes AI fundamentals, trends, and business use cases.',
   },
   {
     question: 'How are participants assessed?',
-    answer: 'The stated mode of assessment is a team project, including a final project presentation to NUS faculty.',
+    answer: 'Assessment is based on a collaborative team project and a final presentation delivered to NUS faculty.',
   },
   {
     question: 'Will every participant receive a certificate?',
-    answer: 'Certificate eligibility depends on meeting the programme completion requirements, including at least 85% attendance, passing the required assignments and projects, and completing the post-programme evaluation.',
+    answer: 'Participants who achieve at least 85% attendance, pass all assignments/projects, and submit the evaluation receive a Certificate by NUS.',
   },
   {
-    question: 'Are the Sentosa and Universal Studios activities guaranteed?',
-    answer: 'These activities form part of the indicative student journey. They remain subject to availability, confirmation, permissions and the agreed programme package.',
+    question: 'Are Sentosa and Universal Studios activities guaranteed?',
+    answer: 'These activities are part of the indicative itinerary and are subject to availability, permissions, and the confirmed package.',
   },
   {
-    question: 'How can I confirm dates, fees and inclusions?',
-    answer: 'Submit an enquiry and specify whether you are interested in the Summer or Winter Program, the participant\'s age or grade level, country of residence, preferred intake and whether you are enquiring as an individual or a group.',
+    question: 'How can I confirm dates, fees, and inclusions?',
+    answer: 'Submit an enquiry stating your preferred track (Summer or Winter), participant age, and whether enquiring as an individual or group.',
   },
 ];
 
 export const nusScaleFinalCtaData = {
   heading: 'Take your next step into AI and machine learning in Singapore.',
-  body: 'Tell us whether you are interested in the Summer or Winter Program and share the participant or group profile. Our team will provide the available intake information, confirmed eligibility, fees, inclusions and registration steps.',
+  body: 'Submit your details for the Summer or Winter intake. Our Singapore team will provide full syllabus details, dates, fees, and registration steps.',
   primaryCta: { label: 'Enquire About the Summer Program', href: '/contact-us?program=summer#student-enquiry' },
   secondaryCta: { label: 'Enquire About the Winter Program', href: '/contact-us?program=winter#student-enquiry' },
 };

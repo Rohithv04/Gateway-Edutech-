@@ -5,7 +5,7 @@ import { Destination } from '@/types';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { DisclaimerBox } from '@/components/ui/DisclaimerBox';
-import { MapPin, Globe, ArrowRight, AlertTriangle } from 'lucide-react';
+import { MapPin, Globe, ArrowRight } from 'lucide-react';
 
 interface DestinationExplorerProps {
   destinations: Destination[];
@@ -44,34 +44,24 @@ export const DestinationExplorer: React.FC<DestinationExplorerProps> = ({ destin
         })}
       </div>
 
-      {/* Destinations Grid (All 16 Countries) */}
+      {/* Destinations Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
         {filteredDestinations.map((dest) => {
-          const isUkraine = dest.id === 'ukraine';
-
           return (
             <Card
               key={dest.id}
               id={dest.id}
-              variant={isUkraine ? 'white' : 'white'}
-              navyTopAccent={!isUkraine}
-              className={`flex flex-col justify-between ${
-                isUkraine ? 'border-[#F9DBAF] bg-[#FFFCF8]' : ''
-              }`}
+              variant="white"
+              navyTopAccent
+              className="flex flex-col justify-between"
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className={`px-2.5 py-1 text-[11px] font-heading font-extrabold rounded-full border ${
-                    isUkraine
-                      ? 'bg-[#FEE4E2] text-[#B42318] border-[#FECDCA]'
-                      : 'bg-pale-blue text-gateway-navy border-soft-border'
-                  }`}>
+                  <span className="px-2.5 py-1 text-[11px] font-heading font-extrabold rounded-full border bg-pale-blue text-gateway-navy border-soft-border">
                     {dest.region}
                   </span>
-                  <div className={`w-8 h-8 rounded-full flex items-center justify-center ${
-                    isUkraine ? 'bg-[#FEF0C7] text-[#B54708]' : 'bg-pale-blue text-gateway-sky'
-                  }`}>
-                    {isUkraine ? <AlertTriangle className="w-4 h-4" /> : <MapPin className="w-4 h-4" />}
+                  <div className="w-8 h-8 rounded-full flex items-center justify-center bg-pale-blue text-gateway-sky">
+                    <MapPin className="w-4 h-4" />
                   </div>
                 </div>
 
@@ -97,7 +87,7 @@ export const DestinationExplorer: React.FC<DestinationExplorerProps> = ({ destin
               <div className="mt-6 pt-4 border-t border-soft-border/60">
                 <Button
                   href={`/contact-us?destination=${encodeURIComponent(dest.name)}#student-enquiry`}
-                  variant={isUkraine ? 'outline' : 'secondary'}
+                  variant="secondary"
                   size="sm"
                   className="w-full text-xs font-bold"
                 >

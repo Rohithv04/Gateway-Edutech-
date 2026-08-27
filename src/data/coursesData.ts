@@ -3,20 +3,20 @@ import { CourseCategory, FaqItem, StepItem } from '@/types';
 export const coursesHeroData = {
   eyebrow: 'EXPLORE INTERNATIONAL STUDY OPTIONS',
   title: 'Find a Course That Fits Your Strengths and Future Direction',
-  body: 'The right course should connect your academic background, interests and future plans. Explore our popular study areas below, then speak with an advisor to compare suitable programmes, institutions, destinations and entry requirements.',
+  body: 'Choosing the right course aligns your academic strengths with future career goals. Explore popular disciplines below and connect with our advisors to compare programmes, prerequisites, and global universities.',
   cta: { label: 'Get Course Guidance', href: '#categories' },
 };
 
 export const courseSelectionChecklist = {
   heading: 'Begin with fit—not popularity alone.',
-  body: 'Before shortlisting a programme, consider what you enjoy learning, the subjects you perform well in, the qualification level you need, the type of work you may want to pursue and the countries that offer suitable pathways. We help you evaluate these factors together.',
+  body: 'Before shortlisting a course, evaluate your subject strengths, desired qualification level, financial budget, and target study destinations. We guide you through each factor.',
   points: [
-    'Academic eligibility and prerequisite subjects',
-    'Programme content and specialisations',
+    'Academic prerequisites and subject eligibility',
+    'Curriculum structure and specialisations',
     'Qualification level and progression route',
-    'Tuition, living costs and available funding',
-    'Destination preferences and current visa conditions',
-    'Personal interests and future career direction',
+    'Tuition costs, living expenses, and scholarships',
+    'Destination fit and current visa policies',
+    'Personal interests and long-term career goals',
   ],
 };
 
@@ -24,57 +24,50 @@ export const allCourseCategories: CourseCategory[] = [
   {
     id: 'arts-humanities-social-sciences',
     name: 'Arts, Humanities & Social Sciences',
-    description: 'Explore disciplines that examine people, society, culture, communication and ideas.',
-    commonAreas: 'Business communication, psychology, sociology, media, international relations, languages, history and related fields.',
+    description: 'Explore communication, culture, human behaviour, media, and global affairs.',
+    commonAreas: 'Psychology, media, international relations, journalism, and humanities.',
     iconName: 'book-open',
-  },
-  {
-    id: 'architecture-built-environment',
-    name: 'Architecture & Built Environment',
-    description: 'Develop creative, technical and planning knowledge for the spaces and systems people use.',
-    commonAreas: 'Architecture, interior architecture, construction management, quantity surveying, urban planning and related disciplines.',
-    iconName: 'building',
   },
   {
     id: 'hospitality-hotel-management',
     name: 'Hospitality & Hotel Management',
-    description: 'Build practical and managerial knowledge for hotels, restaurants, events and customer experience.',
-    commonAreas: 'Hotel management, food and beverage, culinary management, events, resort management and hospitality business.',
+    description: 'Operational and leadership skills for hotels, resorts, culinary arts, and events.',
+    commonAreas: 'Hotel management, food & beverage, event management, and luxury hospitality.',
     iconName: 'hotel',
   },
   {
     id: 'travel-tourism',
     name: 'Travel & Tourism',
-    description: 'Study the planning, management and promotion of travel experiences, destinations and tourism services.',
-    commonAreas: 'Tourism management, aviation and travel services, destination marketing, events and visitor experience.',
+    description: 'Management, aviation services, and destination marketing in global tourism.',
+    commonAreas: 'Tourism management, aviation operations, sustainable tourism, and visitor experience.',
     iconName: 'compass',
   },
   {
     id: 'engineering-technology',
     name: 'Engineering & Technology',
-    description: 'Explore problem-solving disciplines that apply science, mathematics, design and technology.',
-    commonAreas: 'Mechanical, civil, electrical, electronics, mechatronics, computer, software and other engineering pathways.',
+    description: 'Technical and analytical disciplines applying computing, science, and engineering.',
+    commonAreas: 'Computer science, software, mechanical, electrical, and civil engineering.',
     iconName: 'cpu',
   },
   {
     id: 'foundation-pathway-programmes',
     name: 'Foundation & Pathway Programmes',
-    description: 'Prepare for entry into an undergraduate degree when direct admission requirements are not yet met.',
-    commonAreas: 'Foundation studies, international year programmes, academic English, diploma-to-degree pathways and bridging programmes.',
+    description: 'Preparatory routes bridging academic or English prerequisites for direct university entry.',
+    commonAreas: 'International foundation year, diploma-to-degree pathways, and pre-masters bridging.',
     iconName: 'graduation-cap',
   },
   {
     id: 'health-sciences',
     name: 'Health Sciences',
-    description: 'Develop knowledge for healthcare, wellbeing, research, community health and allied health environments.',
-    commonAreas: 'Public health, healthcare management, biomedical science, nutrition, health promotion and selected allied health pathways.',
+    description: 'Healthcare administration, biomedical sciences, and community health disciplines.',
+    commonAreas: 'Public health, healthcare management, biomedical science, and nutrition.',
     iconName: 'activity',
   },
   {
     id: 'medicine',
     name: 'Medicine',
-    description: 'Understand available medical study pathways, academic eligibility and country-specific requirements before applying.',
-    commonAreas: 'Medicine and related pre-medical or foundation pathways, subject to institution and regulatory requirements.',
+    description: 'Comprehensive medical qualifications, clinical prerequisites, and international recognition.',
+    commonAreas: 'Undergraduate medicine (MBBS/MD), pre-medical pathways, and clinical sciences.',
     iconName: 'stethoscope',
   },
 ];
@@ -82,47 +75,47 @@ export const allCourseCategories: CourseCategory[] = [
 export const courseConsultationSteps: StepItem[] = [
   {
     number: 1,
-    title: 'Share your qualifications',
-    description: 'Share your academic qualifications, subjects, grades and language-test status.',
+    title: 'Share Qualifications',
+    description: 'Submit your academic transcripts, subjects, and language test scores.',
   },
   {
     number: 2,
-    title: 'Define your preferences',
-    description: 'Tell us your preferred course area, destination, budget and intake timeline.',
+    title: 'Define Preferences',
+    description: 'Specify your target study discipline, countries, intake, and budget.',
   },
   {
     number: 3,
-    title: 'Receive pathway discussion',
-    description: 'Receive a preliminary discussion on suitable programme types and possible pathways.',
+    title: 'Explore Pathways',
+    description: 'Receive tailored programme recommendations and entry criteria.',
   },
   {
     number: 4,
-    title: 'Compare shortlisted options',
-    description: 'Compare shortlisted options and understand entry requirements before applying.',
+    title: 'Compare Shortlist',
+    description: 'Evaluate curriculum, tuition, and admissions requirements before applying.',
   },
 ];
 
 export const courseFaqsData: FaqItem[] = [
   {
     question: 'Can I apply if my previous qualification is in a different subject?',
-    answer: 'Possibly. Some programmes accept students from varied academic backgrounds, while others require specific subjects or prior qualifications. We will help you identify the relevant conditions.',
+    answer: 'Yes, for many disciplines. Some conversion programmes accept diverse academic backgrounds, while specialized technical degrees require relevant subject prerequisites.',
   },
   {
     question: 'What is a foundation or pathway programme?',
-    answer: 'A foundation or pathway programme can help students build the academic or language preparation required before progressing to a degree, subject to successful completion and institution rules.',
+    answer: 'A foundation programme provides academic and English-language preparation, enabling direct progression to an undergraduate degree upon successful completion.',
   },
   {
     question: 'Can you help me compare similar courses in different countries?',
-    answer: 'Yes. We can help you compare programme structure, entry requirements, estimated costs and other practical factors across available destinations.',
+    answer: 'Yes. We compare curriculum structure, tuition fees, entry criteria, and post-study opportunities across multiple destinations.',
   },
   {
-    question: 'Do you provide career guarantees after a course?',
-    answer: 'No. Employment outcomes depend on many factors, including the student’s skills, experience, market conditions, immigration rules and employer decisions.',
+    question: 'Do you guarantee employment after course completion?',
+    answer: 'No. Employment outcomes depend on individual merit, professional skills, market conditions, and immigration regulations.',
   },
 ];
 
 export const coursesFinalCtaData = {
   heading: 'Start with a profile-based course consultation.',
-  body: 'Share your academic record, subject interests and preferred destinations. Our advisors will help you shortlist relevant course options and entry requirements.',
+  body: 'Share your academic background and subject interests with our advisors to shortlist matching courses and admission criteria.',
   cta: { label: 'Book a Course Consultation', href: '/contact-us#student-enquiry' },
 };

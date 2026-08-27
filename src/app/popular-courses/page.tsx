@@ -22,7 +22,7 @@ import { ArrowRight, CheckCircle2, BookOpen } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Popular Courses to Study Abroad | Gateway Edutech SEA',
   description:
-    'Explore popular international course categories including engineering, hospitality, health sciences, medicine, architecture, tourism and pathway programmes.',
+    'Explore popular international course categories including engineering, hospitality, health sciences, medicine, tourism, and pathway programmes.',
   keywords: [
     'courses to study abroad',
     'international courses',

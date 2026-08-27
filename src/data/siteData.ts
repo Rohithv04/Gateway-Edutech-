@@ -27,7 +27,7 @@ export const mainNavItems: NavItem[] = [
       {
         label: 'Study Destinations',
         href: '/study-abroad',
-        description: 'Explore 16 global study destinations across Asia, Europe, Americas & Middle East',
+        description: 'Explore 14 global study destinations across Asia, Europe, Americas & Middle East',
       },
       {
         label: 'NUS SCALE Youth Programmes',
@@ -58,7 +58,8 @@ export const footerLinks = {
     { label: 'Health Sciences', href: '/popular-courses#health-sciences' },
     { label: 'Medicine', href: '/popular-courses#medicine' },
     { label: 'Arts, Humanities & Social Sciences', href: '/popular-courses#arts-humanities-social-sciences' },
-    { label: 'Architecture & Built Environment', href: '/popular-courses#architecture-built-environment' },
+    { label: 'Travel & Tourism', href: '/popular-courses#travel-tourism' },
+    { label: 'Foundation & Pathway Programmes', href: '/popular-courses#foundation-pathway-programmes' },
     { label: 'View All Course Categories', href: '/popular-courses' },
   ],
   destinations: [

@@ -40,13 +40,13 @@ export default function StudentProgrammesPage() {
       id: 'destinations',
       badge: 'Global Pathways',
       title: 'Study Destinations',
-      subtitle: 'Compare 16 International Countries',
+      subtitle: 'Compare 14 International Countries',
       description:
-        'Explore study opportunities across Singapore, Australia, Canada, the United Kingdom, the United States, Europe, and the UAE. We help you compare academic eligibility, living costs, entry conditions, and visa considerations.',
+        'Explore study opportunities across Singapore, Australia, Canada, the UK, the US, Europe, and the UAE with expert guidance on eligibility and admissions.',
       highlights: [
-        '16 countries across Asia, Europe, North America, Oceania & Middle East',
-        'Transparent cost, requirement, and intake comparison',
-        'Official immigration notice and regular regulatory reviews',
+        '14 destinations across Asia, Europe, Americas & Middle East',
+        'Transparent comparison of tuition, living costs & visas',
+        'Guidance aligned with official immigration regulations',
       ],
       href: '/study-abroad',
       ctaText: 'Explore Study Destinations',
@@ -56,13 +56,13 @@ export default function StudentProgrammesPage() {
       id: 'nus-scale',
       badge: 'Seasonal Youth Track',
       title: 'NUS SCALE Youth Programmes',
-      subtitle: '8-Day AI & Machine Learning in Singapore',
+      subtitle: '8-Day AI & ML Journey in Singapore',
       description:
-        'Structured eight-day learning journeys for youth and student groups. Features 5 days on campus, 15 training hours delivered by NUS SCALE, team project assessment, and certificate eligibility upon meeting completion requirements.',
+        'Structured 8-day learning journeys in Singapore featuring 5 days on campus, 15 training hours delivered by NUS SCALE, team projects, and Certificate eligibility.',
       highlights: [
-        'Summer Program: Machine Learning Applications',
-        'Winter Program: AI & ML Fundamentals',
-        '5 days on-campus academic delivery by NUS SCALE',
+        'Summer Track: Machine Learning Applications',
+        'Winter Track: AI & ML Fundamentals',
+        '5 days on-campus academic sessions by NUS SCALE',
       ],
       href: '/nus-scale-youth-programmes',
       ctaText: 'Explore NUS SCALE Programmes',
@@ -76,11 +76,11 @@ export default function StudentProgrammesPage() {
       title: 'Student Services',
       subtitle: '9 Connected Stages of Guidance',
       description:
-        'From course shortlisting and profile assessment to institution applications, visa-document guidance, scholarship planning, and pre-departure preparation, our team provides practical, structured support.',
+        'From profile evaluation and university selection to admission submissions, visa documents, and pre-departure briefings, we support your entire journey.',
       highlights: [
-        'Profile-first counselling and institution selection',
-        'Complete admission & visa-document checklist guidance',
-        'Accommodation planning and pre-departure orientation',
+        'Profile-first counselling and university matching',
+        'Complete admission & visa-document checklist support',
+        'Housing planning and pre-departure orientation',
       ],
       href: '/study-services',
       ctaText: 'View All Student Services',
@@ -106,7 +106,7 @@ export default function StudentProgrammesPage() {
             </h1>
 
             <p className="text-base sm:text-lg lg:text-xl text-muted-text leading-relaxed font-normal">
-              Whether you are planning full-degree overseas studies, looking for short-term seasonal academic immersion in Singapore, or seeking step-by-step application guidance, explore our primary student programme pillars below.
+              Whether you are planning full-degree overseas studies, looking for short-term seasonal academic immersion in Singapore, or seeking step-by-step application guidance, explore our primary offerings below.
             </p>
           </div>
         </div>
@@ -194,7 +194,7 @@ export default function StudentProgrammesPage() {
           <SectionHeader
             eyebrow="ADVISORY COMMITMENT"
             title="Guidance Built Around the Student"
-            subtitle="Every student profile is unique. Our Singapore-based advisors evaluate your academic strengths, budget, and long-term career direction to identify the most suitable programmes."
+            subtitle="Every student profile is unique. Our Singapore-based advisors evaluate your academic strengths, budget, and career direction to identify matching programmes."
             align="center"
             className="mb-8"
           />
@@ -204,7 +204,7 @@ export default function StudentProgrammesPage() {
               Need personalized guidance on which programme fits your goals?
             </h3>
             <p className="text-sm text-muted-text leading-relaxed mb-6">
-              Connect directly with an education advisor in Singapore to review courses, entry prerequisites, intake calendars, and application timelines.
+              Connect directly with an education advisor in Singapore to review courses, prerequisites, and application timelines.
             </p>
             <Button
               href="/contact-us#student-enquiry"
